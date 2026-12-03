@@ -15,9 +15,9 @@
               "state": {
                 "file": "Lecture.canvas",
                 "viewState": {
-                  "x": 36855.93922993883,
-                  "y": 112.87032202978006,
-                  "zoom": -0.9999999999999999
+                  "x": -5676.80994250937,
+                  "y": 548.3015992175553,
+                  "zoom": -2.4000000000000004
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "a556c92b149ac937",
@@ -193,6 +194,7 @@
   },
   "active": "9cba7c6a58528888",
   "lastOpenFiles": [
+    "Images/Graph.png",
     "Images/Examples/Deaths.png",
     "Images/Examples/Communities.png",
     "Images/Examples/Food.png",
@@ -203,7 +205,6 @@
     "Images/Examples/Obsidian.png",
     "Images/Examples/Screenshot From 2026-12-02 22-35-13.png",
     "Images/Examples/JumpHostSpy.png",
-    "Images/Examples/WorldOfGoo.png",
     "Lecture.canvas",
     "Images/Concepts/VisualConsiderations",
     "Images/Concepts/KnowledgeGraph",
