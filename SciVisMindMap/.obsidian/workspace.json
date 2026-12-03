@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "bfa2702824738401",
+    "type": "split",
+    "children": [
+      {
+        "id": "b902ffd7e264df99",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9cba7c6a58528888",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Lecture.canvas",
+                "viewState": {
+                  "x": 36855.93922993883,
+                  "y": 112.87032202978006,
+                  "zoom": -0.9999999999999999
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Lecture"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ce980fb4c0b0e2e6",
+    "type": "split",
+    "children": [
+      {
+        "id": "433442e81355f1f1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5832d2a1a22536ff",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "da40dfa3d4507cb1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "59508528c65aa9c2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a556c92b149ac937",
+    "type": "split",
+    "children": [
+      {
+        "id": "22db125252212e06",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a466263b0961fd18",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Lecture.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "76e09bcbff34eebb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Lecture.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "f32ab7fbbba0643f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e9f2a486a5e1b7ed",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "433fff73ce0735e0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Lecture.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9cba7c6a58528888",
+  "lastOpenFiles": [
+    "Images/Examples/Deaths.png",
+    "Images/Examples/Communities.png",
+    "Images/Examples/Food.png",
+    "Images/Examples/Water.png",
+    "Images/Concepts/Molecules.png",
+    "Images/Examples/Molecules.png",
+    "Images/Examples/UseCaseUML.png",
+    "Images/Examples/Obsidian.png",
+    "Images/Examples/Screenshot From 2026-12-02 22-35-13.png",
+    "Images/Examples/JumpHostSpy.png",
+    "Images/Examples/WorldOfGoo.png",
+    "Lecture.canvas",
+    "Images/Concepts/VisualConsiderations",
+    "Images/Concepts/KnowledgeGraph",
+    "Images/Concepts/Layouts",
+    "Images/Concepts/GeoRef",
+    "Images/Concepts/Wrangling",
+    "Images/Examples",
+    "Images/Concepts/TS",
+    "Images/Concepts",
+    "Images/Workflow",
+    "Images",
+    "Welcome.md"
+  ]
+}
